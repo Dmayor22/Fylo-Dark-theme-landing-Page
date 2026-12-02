@@ -92,15 +92,16 @@ header ul li a:hover {
   cursor: pointer;
 }
 .product_container {
-  margin-top: 50px;
+  margin: 50px 0;
+  border: 2px solid;
 }
 
 .product {
-  width: 50%;
-  margin: 0 auto;
+  width: 60%;
+  margin: 40px auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 40px;
+  gap: 70px;
   text-align: center;
 }
 
@@ -108,13 +109,41 @@ header ul li a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  border: 1px solid #fff;
 }
 
-.product_details img {
-  width: 50px;
-  height: 50px;
+.product_details div {
+  width: 60px;
+  height: 60px;
   margin-bottom: 20px;
+}
+
+.product_details > .image_one {
+  background-image: url("../images/icon-access-anywhere.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.product_details > .image_two {
+  background-image: url("../images/icon-security.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.product_details > .image_three {
+  background-image: url("../images/icon-collaboration.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.product_details > .image_four {
+  background-image: url("../images/icon-any-file.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.product_details > div img {
+  width: 100%;
 }
 
 .product_details h3 {
@@ -124,6 +153,57 @@ header ul li a:hover {
 .product_details p {
   max-width: 90%;
   font-size: 14px;
+}
+
+.stay_productive {
+  margin: 40px 0;
+  padding: 20px 40px;
+}
+
+.stay_productive > div {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 30px;
+}
+
+.stay_productive > div > img {
+  width: 500px;
+}
+
+.productive_details {
+  margin-top: 70px;
+  width: 500px;
+}
+
+.productive_details h2 {
+  width: 300px;
+  line-height: 1.2;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.productive_details p:first-of-type {
+  margin-bottom: 10px;
+}
+
+.productive_details p {
+  font-size: 14px;
+  opacity: 0.7;
+  line-height: 1.4;
+}
+
+.productive_details a {
+  margin-top: 20px;
+  display: block;
+  color: var(--Teal_200);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border-bottom: 2px solid var(--Teal_200);
+  padding-bottom: 4px;
+  width: fit-content;
 }
 
 .socil_links a {
