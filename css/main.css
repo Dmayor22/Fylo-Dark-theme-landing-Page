@@ -93,7 +93,6 @@ header ul li a:hover {
 }
 .product_container {
   margin: 50px 0;
-  border: 2px solid;
 }
 
 .product {
@@ -204,6 +203,50 @@ header ul li a:hover {
   border-bottom: 2px solid var(--Teal_200);
   padding-bottom: 4px;
   width: fit-content;
+}
+
+.testimonails {
+  padding: 20px 0;
+  display: flex;
+  margin: 30px 0;
+}
+
+.testimonails_container {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.testimonial_details {
+  background: var(--Navy_900);
+  padding: 30px;
+  width: 350px;
+  font-size: 15px;
+}
+
+.testimonial_details .profile {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.testimonial_details .profile > img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.testimonial_details .profile .user_details {
+  font-size: 12px;
+}
+
+.testimonial_details .profile .user_details h2 {
+  font-size: 14px;
+}
+
+.testimonial_details .profile .user_details p {
+  opacity: 0.7;
 }
 
 .socil_links a {
