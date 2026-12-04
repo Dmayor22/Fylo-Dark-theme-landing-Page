@@ -208,7 +208,7 @@ header ul li a:hover {
 .testimonails {
   padding: 20px 0;
   display: flex;
-  margin: 30px 0;
+  margin: 30px 0 100px 0;
 }
 
 .testimonails_container {
@@ -249,6 +249,41 @@ header ul li a:hover {
   opacity: 0.7;
 }
 
+/* footer */
+footer {
+  background-color: var(--Navy_950);
+  width: 100%;
+  padding: 100px 70px;
+}
+.subscribe {
+  display: none;
+}
+
+footer > img {
+  width: 100px;
+  margin-bottom: 30px;
+}
+
+.footer_details {
+  display: flex;
+  gap: 20px;
+}
+
+.location {
+  display: flex;
+  gap: 15px;
+  flex-basis: 30%;
+}
+
+footer .location > img {
+  width: 15px;
+  height: 15px;
+}
+
+footer .contact {
+  
+
+}
 .socil_links a {
   border: 1px solid #fff;
   border-radius: 50%;
