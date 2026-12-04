@@ -251,17 +251,62 @@ header ul li a:hover {
 
 /* footer */
 footer {
-  /* background-color: var(--Navy_950); */
+  position: relative;
+  background-color: var(--Navy_950);
   width: 100%;
   padding: 100px 70px 50px 70px;
+  margin-top: 200px;
 }
 .subscribe {
-  display: none;
+  position: absolute;
+  top: -100px;
+  left: 320px;
+  text-align: center;
+  background: var(--Navy_900);
+  padding: 30px 50px;
+  width: 800px;
+}
+.subscribe h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.subscribe p {
+  font-size: 14px;
+  opacity: 0.7;
+  width: 650px;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+.subscribe input {
+  flex-basis: 63%;
+}
+.subscribe button,
+.subscribe input {
+  padding: 13px 20px;
+  border-radius: 22px;
+  border: 0;
+  outline: 0;
+}
+
+.subscribe button {
+  background: var(--Cyan_500);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
 }
 
 footer > img {
   width: 100px;
   margin-bottom: 30px;
+  margin-top: 70px;
 }
 
 .footer_details {
@@ -302,18 +347,30 @@ footer .ref_link ul li a {
   color: #fff;
 }
 
-/* .socil_links a {
+.socil_links a {
   border: 1px solid #fff;
   border-radius: 50%;
-  padding: 15px;
-  font-size: 10px;
+  padding: 7px;
+  font-size: 16px;
   color: #fff;
   margin-left: 10px;
-} */
+}
 
 footer .bio {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 10px;
+  margin-top: 45px;
+  font-size: 1rem;
+}
+
+.bio p a {
+  text-decoration: none;
+  letter-spacing: 0.1rem;
+  margin-right: 5px;
+  color: var(--Teal_200);
+}
+
+.bio p a:hover {
+  text-decoration: underline;
 }
