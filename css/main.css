@@ -251,9 +251,9 @@ header ul li a:hover {
 
 /* footer */
 footer {
-  background-color: var(--Navy_950);
+  /* background-color: var(--Navy_950); */
   width: 100%;
-  padding: 100px 70px;
+  padding: 100px 70px 50px 70px;
 }
 .subscribe {
   display: none;
@@ -266,7 +266,7 @@ footer > img {
 
 .footer_details {
   display: flex;
-  gap: 20px;
+  gap: 100px;
 }
 
 .location {
@@ -280,13 +280,40 @@ footer .location > img {
   height: 15px;
 }
 
-footer .contact {
-  
-
+footer .contact .contact_info {
+  display: flex;
+  align-items: center;
+  gap: 40px;
 }
-.socil_links a {
+
+.contact_info:first-of-type {
+  margin-bottom: 15px;
+}
+
+footer .ref_link ul {
+  list-style: none;
+}
+
+footer .ref_link ul li {
+  padding-bottom: 15px;
+}
+footer .ref_link ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* .socil_links a {
   border: 1px solid #fff;
   border-radius: 50%;
-  padding: 5px;
+  padding: 15px;
   font-size: 10px;
+  color: #fff;
+  margin-left: 10px;
+} */
+
+footer .bio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
 }
