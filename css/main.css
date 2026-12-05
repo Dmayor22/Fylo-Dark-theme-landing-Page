@@ -5,6 +5,7 @@
   --Navy_800: hsl(219, 30%, 18%);
   --Teal_200: hsl(176, 68%, 64%);
   --Cyan_500: hsl(198, 60%, 50%);
+  --Cyan_600: hsl(198, 60%, 80%);
   --Red_500: hsl(0, 100%, 63%);
 }
 
@@ -19,11 +20,15 @@ body {
   background-color: var(--Navy_800);
   padding: 30px 40px;
   color: #fff;
+}
+
+/* main {
   background-image: url(../images/bg-curvy-desktop.svg);
   background-repeat: no-repeat;
   background-position-y: 50%;
   background-size: contain;
-}
+
+} */
 
 header {
   display: flex;
@@ -205,10 +210,18 @@ header ul li a:hover {
   width: fit-content;
 }
 
+.productive_details a:hover {
+  border-bottom: 2px solid #fff;
+  color: #fff;
+}
+
 .testimonails {
   padding: 20px 0;
   display: flex;
   margin: 30px 0 100px 0;
+  background-image: url(../images/bg-quotes.png);
+  background-repeat: no-repeat;
+  background-position-x: 187px;
 }
 
 .testimonails_container {
@@ -303,6 +316,11 @@ form {
   font-size: 13px;
 }
 
+.subscribe button:hover {
+  background: var(--Cyan_600);
+  
+}
+
 footer > img {
   width: 100px;
   margin-bottom: 30px;
@@ -354,6 +372,11 @@ footer .ref_link ul li a {
   font-size: 16px;
   color: #fff;
   margin-left: 10px;
+  transition: color 0.2s ease-in;
+}
+
+.socil_links a:hover {
+  color: var(--Teal_200);
 }
 
 footer .bio {
