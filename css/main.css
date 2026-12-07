@@ -95,10 +95,9 @@ header ul li a:hover {
 
 .product {
   width: 100%;
-  margin: 40px auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 70px;
+  gap: 20px;
   text-align: center;
 }
 
@@ -106,6 +105,9 @@ header ul li a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 80%;
+  padding: 15px;
+  margin: 0 auto;
 }
 
 .product_details div {
@@ -148,7 +150,7 @@ header ul li a:hover {
 }
 
 .product_details p {
-  max-width: 90%;
+  max-width: 100%;
   font-size: 14px;
 }
 
