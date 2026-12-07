@@ -298,6 +298,15 @@ form {
   gap: 10px;
 }
 
+#errorMessage {
+  color: red;
+  font-size: 12px;
+  text-align: left;
+  margin: 6px 100px;
+  font-weight: 700;
+  display: none;
+}
+
 .subscribe input {
   flex-basis: 63%;
 }
@@ -318,7 +327,6 @@ form {
 
 .subscribe button:hover {
   background: var(--Cyan_600);
-  
 }
 
 footer > img {
