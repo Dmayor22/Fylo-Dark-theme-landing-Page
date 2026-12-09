@@ -39,6 +39,7 @@ header ul {
   align-items: center;
   gap: 40px;
   list-style: none;
+  width: 100%;
 }
 
 header ul li a {
@@ -156,7 +157,6 @@ header ul li a:hover {
 
 .stay_productive {
   margin: 40px 0;
-  padding: 20px 40px;
 }
 
 .stay_productive > div {
@@ -423,5 +423,26 @@ footer .bio {
 
   .product {
     grid-template-columns: repeat(1, 1fr);
+  }
+
+
+  .stay_productive > div {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stay_productive > div > img {
+    width: 100%;
+  }
+
+  .productive_details {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .productive_details h2 {
+    width: 100%;
+    font-size: 1rem;
   }
 }
