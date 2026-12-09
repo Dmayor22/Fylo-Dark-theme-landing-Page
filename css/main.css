@@ -458,11 +458,31 @@ footer .bio {
   }
 
   .subscribe {
-    display: none;
+    top: -120px;
+    left: 38px;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .subscribe h3 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+
+  .subscribe p {
+    font-size: 14px;
+    opacity: 0.7;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  form {
+    flex-direction: column;
   }
 
   footer {
-    padding: 30px;
+    padding: 240px 30px 30px 30px;
   }
 
   .footer_details {
@@ -472,6 +492,10 @@ footer .bio {
 
   footer > img {
     width: 150px;
+  }
+
+  .socil_links {
+    margin: 0 auto;
   }
 
   .bio p {
