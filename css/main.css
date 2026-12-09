@@ -262,7 +262,7 @@ footer {
   position: relative;
   background-color: var(--Navy_950);
   width: 100%;
-  padding: 100px 70px 50px 70px;
+  padding: 150px 70px 50px 70px;
   margin-top: 200px;
 }
 .subscribe {
@@ -327,7 +327,6 @@ form {
 footer > img {
   width: 100px;
   margin-bottom: 30px;
-  margin-top: 70px;
 }
 
 .footer_details {
@@ -425,7 +424,6 @@ footer .bio {
     grid-template-columns: repeat(1, 1fr);
   }
 
-
   .stay_productive > div {
     width: 100%;
     flex-direction: column;
@@ -444,5 +442,40 @@ footer .bio {
   .productive_details h2 {
     width: 100%;
     font-size: 1rem;
+  }
+
+  .testimonails {
+    padding: 0;
+    display: block;
+  }
+
+  .testimonails_container {
+    flex-direction: column;
+  }
+
+  .testimonial_details {
+    width: 100%;
+  }
+
+  .subscribe {
+    display: none;
+  }
+
+  footer {
+    padding: 30px;
+  }
+
+  .footer_details {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  footer > img {
+    width: 150px;
+  }
+
+  .bio p {
+    font-size: 14px;
+    text-align: center;
   }
 }
