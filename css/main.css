@@ -18,7 +18,7 @@
 body {
   font-family: "Raleway", sans-serif;
   background-color: var(--Navy_800);
-  padding: 30px 40px;
+  padding: 20px 20px 0px 20px;
   color: #fff;
 }
 
@@ -27,6 +27,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 20px;
 }
 
 header img {
@@ -37,9 +38,8 @@ header ul {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 40px;
+  gap: 50px;
   list-style: none;
-  width: 100%;
 }
 
 header ul li a {
@@ -171,7 +171,7 @@ header ul li a:hover {
 }
 
 .productive_details {
-  margin-top: 70px;
+  align-self: center;
   width: 500px;
 }
 
@@ -409,7 +409,7 @@ footer .bio {
 
 /* mobile view */
 /* responsiveness */
-@media (max-width: 500px) {
+@media (max-width: 768px) {
   body {
     max-width: 500px;
   }
@@ -505,5 +505,20 @@ footer .bio {
   .bio p {
     font-size: 14px;
     text-align: center;
+  }
+}
+
+/* Tablet View */
+@media (max-width: 800px) {
+  .testimonails_container {
+    width: 100%;
+  }
+
+  .stay_productive > div {
+    max-width: 100%;
+  }
+
+  .stay_productive > div > img {
+    width: 400px;
   }
 }
