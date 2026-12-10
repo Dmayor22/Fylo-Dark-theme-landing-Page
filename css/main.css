@@ -259,21 +259,27 @@ header ul li a:hover {
 
 /* footer */
 footer {
-  position: relative;
   background-color: var(--Navy_950);
   width: 100%;
-  padding: 150px 70px 50px 70px;
-  margin-top: 200px;
+  padding: 0px 70px 50px 70px;
+  margin-top: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 .subscribe {
-  position: absolute;
-  top: -100px;
-  left: 320px;
   text-align: center;
   background: var(--Navy_900);
   padding: 30px 50px;
-  width: 800px;
+  width: 100%;
+  max-width: 815px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  margin-top: -100px;
+  margin-bottom: 50px;
 }
+
 .subscribe h3 {
   font-size: 2rem;
   margin-bottom: 15px;
@@ -327,6 +333,7 @@ form {
 footer > img {
   width: 100px;
   margin-bottom: 30px;
+  align-self: flex-start;
 }
 
 .footer_details {
@@ -457,12 +464,13 @@ footer .bio {
     width: 100%;
   }
 
+  footer {
+    padding: 0px 30px 30px 30px;
+    margin-top: 250px;
+  }
+
   .subscribe {
-    top: -120px;
-    left: 38px;
-    width: 80%;
-    margin: 0 auto;
-    text-align: center;
+    margin-top: -120px;
   }
 
   .subscribe h3 {
@@ -477,17 +485,13 @@ footer .bio {
     margin: 0 auto;
   }
 
-  form {
-    flex-direction: column;
-  }
-
-  footer {
-    padding: 240px 30px 30px 30px;
-  }
-
   .footer_details {
     flex-direction: column;
     gap: 50px;
+  }
+
+  form {
+    flex-direction: column;
   }
 
   footer > img {
