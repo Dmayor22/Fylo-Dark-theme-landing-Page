@@ -1,44 +1,60 @@
-// variables
+// Variables
 const emailInput = document.getElementById("email");
-const MobileEmail = document.getElementById("Mobileemail");
-const submitForm = document.getElementById("submit");
-const MobileSubmit = document.getElementById("MobileSubmit");
-const errMsg = document.querySelector("#errorMessage");
-const MobileErrorMessage = document.querySelector("#MobileerrorMessage");
+const submitForm = document.getElementById("formSubmit");
+const errMsg = document.getElementById("errorMessage");
+const mobileErrMsg = document.getElementById("mobileerr");
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function handleSubmit(formType, emailType, errType) {
-  formType.addEventListener("submit", (e) => {
-    e.preventDefault();
+let hasError = false;
 
-    const inputValue = emailType.value.trim().toLowerCase();
+// Handle error display
+function handleErr() {
+  if (!hasError) return;
 
-    if (!inputValue || !emailRegex.test(inputValue)) {
-      errType.textContent = "Please provide a valid email address";
-      errType.style.display = "block";
+  if (window.innerWidth > 768) {
+    errMsg.textContent = "Please provide a valid email address";
 
-      emailType.style.borderColor = "red";
+    errMsg.style.display = "block";
+    mobileErrMsg.style.display = "none";
+  } else {
+    mobileErrMsg.textContent = "Please provide a valid email address";
 
-      emailType.addEventListener("input", () => {
-        emailType.style.borderColor = "hsl(0, 0%, 59%)";
-        errType.style.display = "none";
-      });
-      return false;
-    }
-
-    if (inputValue) {
-      alert("email submitted");
-
-      emailType.value = " ";
-    }
-  });
+    mobileErrMsg.style.display = "block";
+    errMsg.style.display = "none";
+  }
 }
 
-if (submitForm) {
-  handleSubmit(submitForm, emailInput, errMsg);
-}
+// Handle form submission
+submitForm.addEventListener("submit", (e) => {
+  e.preventDefault();
 
-if (MobileSubmit) {
-  handleSubmit(MobileSubmit, MobileEmail, MobileErrorMessage);
-}
+  const inputValue = emailInput.value.trim().toLowerCase();
+
+  if (!inputValue || !emailRegex.test(inputValue)) {
+    hasError = true;
+    handleErr();
+
+    return;
+  }
+
+  hasError = false;
+
+  errMsg.style.display = "none";
+  mobileErrMsg.style.display = "none";
+
+  alert("Email submitted");
+
+  emailInput.value = "";
+});
+
+// Handle input changes
+emailInput.addEventListener("input", () => {
+  hasError = false;
+
+  errMsg.style.display = "none";
+  mobileErrMsg.style.display = "none";
+});
+
+// Handle screen resizing
+window.addEventListener("resize", handleErr);

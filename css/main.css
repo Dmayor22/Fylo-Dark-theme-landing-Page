@@ -269,6 +269,7 @@ footer {
   align-items: center;
   flex-direction: column;
 }
+
 .subscribe {
   text-align: center;
   background: var(--Navy_900);
@@ -279,6 +280,8 @@ footer {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   margin-top: -100px;
   margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
 }
 
 .subscribe h3 {
@@ -307,6 +310,10 @@ form {
   text-align: left;
   margin: 6px 100px;
   font-weight: 700;
+  display: none;
+}
+
+#mobileerr {
   display: none;
 }
 
@@ -495,6 +502,19 @@ footer .bio {
 
   form {
     flex-direction: column;
+  }
+
+  #errorMessage {
+    display: none;
+  } 
+
+  #mobileerr {
+    color: red;
+    font-size: 10px;
+    text-align: left;
+    margin: 0 10px;
+    font-weight: 700;
+    display: none;
   }
 
   footer > img {
