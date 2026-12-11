@@ -20,6 +20,7 @@ body {
   background-color: var(--Navy_800);
   padding: 20px 20px 0px 20px;
   color: #fff;
+  width: 100%;
 }
 
 header {
@@ -288,7 +289,8 @@ footer {
 .subscribe p {
   font-size: 14px;
   opacity: 0.7;
-  width: 650px;
+  width: 100%;
+  max-width: 650px;
   margin: 0 auto;
 }
 
@@ -339,6 +341,7 @@ footer > img {
 .footer_details {
   display: flex;
   gap: 100px;
+  width: 100%;
 }
 
 .location {
@@ -509,7 +512,7 @@ footer .bio {
 }
 
 /* Tablet View */
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .testimonails_container {
     width: 100%;
   }
@@ -520,5 +523,14 @@ footer .bio {
 
   .stay_productive > div > img {
     width: 400px;
+  }
+
+  footer {
+    width: 100%;
+  }
+
+  .footer_details {
+    flex-direction: column;
+    gap: 50px;
   }
 }
